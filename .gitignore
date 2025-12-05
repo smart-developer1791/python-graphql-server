@@ -1,0 +1,107 @@
+# ==========================
+# Python
+# ==========================
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# C extensions
+*.so
+
+# Distribution / packaging
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# PyInstaller
+# Usually these files are created by PyInstaller for packaging
+*.manifest
+*.spec
+
+# Installer logs
+pip-log.txt
+pip-delete-this-directory.txt
+
+# ==========================
+# Virtual environments
+# ==========================
+# If you are using venv/virtualenv or poetry, ignore environment folders
+venv/
+.env/
+.env.*
+.venv/
+__pypackages__/
+
+# ==========================
+# IDEs / Editors
+# ==========================
+# VS Code
+.vscode/
+# PyCharm
+.idea/
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# ==========================
+# OS generated files
+# ==========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ==========================
+# Logs
+# ==========================
+# Logs and temporary files
+*.log
+*.out
+*.err
+
+# ==========================
+# Environment / secrets
+# ==========================
+# Do NOT commit .env or any API keys
+.env
+.env.*
+LOCAL_API_KEY
+OPENROUTER_API_KEY
+
+# ==========================
+# Jupyter Notebook checkpoints
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# Coverage / Test artifacts
+# ==========================
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+.hypothesis/
+
+# ==========================
+# Miscellaneous
+# ==========================
+# Temporary files, backup files
+*.swp
+*~
